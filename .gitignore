@@ -1,0 +1,12 @@
+# Dados grandes ficam fora do Git (ver dados/README.md)
+dados/*.tif
+dados/*.tif.aux.xml
+dados/*.zip
+resultados/*.tif
+resultados/*.png
+!resultados/valores_publicados.json
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
