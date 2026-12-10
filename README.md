@@ -2,7 +2,7 @@
 
 Material suplementar do trabalho
 
-> Ramos, A. W. P.; Nascimento Junior, W. R. **GeoIA aplicada à automação de fluxos de geoprocessamento: uma análise comparativa na extração de áreas de vegetação com imagens Sentinel-2.** Simpósio Brasileiro de Sensoriamento Remoto (SBSR), 2027.
+> Ramos, A. W. P. et al. **GeoIA aplicada à automação de fluxos de geoprocessamento: uma análise comparativa na extração de áreas de vegetação com imagens Sentinel-2.** Simpósio Brasileiro de Sensoriamento Remoto (SBSR), 2027.
 
 O estudo compara dois mapas de vegetação de Canaã dos Carajás (PA) em 2025, feitos sobre o mesmo mosaico Sentinel-2 L2A. O método A é a classificação orientada a objetos no eCognition. No método B, o modelo de linguagem Claude Opus 5.5 escreveu e executou o código Python. O modelo não classificou a imagem diretamente. A classificação seguiu regras determinísticas (NDVI ≥ limiar de Otsu, seguido de segmentação SLIC com classe majoritária por segmento), e é esse código que está aqui.
 
