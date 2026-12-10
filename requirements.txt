@@ -1,0 +1,12 @@
+# Versões com que o teste de equivalência foi executado (Python 3.13).
+# As versões da sessão original não foram registradas; ver sessao/registro_da_sessao.md.
+numpy==2.5.3
+scipy==1.18.1
+scikit-image==0.26.0
+rasterio==1.5.2
+geopandas==1.2.1
+shapely==2.2.0
+pyproj==3.8.0
+pyogrio==0.13.0
+# Só para scripts/original/comparacao_sessao.py e para o teste
+pillow==13.0.0

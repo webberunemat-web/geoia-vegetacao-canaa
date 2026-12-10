@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Se usar este material, cite o artigo e este repositório."
+title: "GeoIA na extração de vegetação com Sentinel-2: eCognition x fluxo assistido por IA (material suplementar)"
+type: software
+license: MIT
+authors:
+  - family-names: Ramos
+    given-names: Alexander Webber Perlandim
+    affiliation: "Instituto Tecnológico Vale – Desenvolvimento Sustentável (ITV DS)"
+  - family-names: Nascimento Junior
+    given-names: Wilson da Rocha
+    affiliation: "Instituto Tecnológico Vale – Desenvolvimento Sustentável (ITV DS)"
+keywords:
+  - GeoIA
+  - Sentinel-2
+  - classificação de imagens
+  - eCognition
+  - SLIC
+preferred-citation:
+  type: conference-paper
+  title: "GeoIA aplicada à automação de fluxos de geoprocessamento: uma análise comparativa na extração de áreas de vegetação com imagens Sentinel-2"
+  authors:
+    - family-names: Ramos
+      given-names: Alexander Webber Perlandim
+    - family-names: Nascimento Junior
+      given-names: Wilson da Rocha
+  collection-title: "Anais do Simpósio Brasileiro de Sensoriamento Remoto (SBSR)"
+  year: 2027
