@@ -1,0 +1,52 @@
+{
+ "_descricao": "Valores publicados no artigo (Tabela 1 e seção 3). Cada valor vem com o número de casas decimais com que foi publicado, para a conferência admitir o arredondamento.",
+ "tabela_1": {
+  "pixel": {
+   "area_vegetacao_km2": [1863.8, 1],
+   "Dk_pct": [6.8, 1],
+   "vegetacao_nos_dois_km2": [1688.5, 1],
+   "apenas_metodo_A_km2": [56.6, 1],
+   "apenas_metodo_B_km2": [175.3, 1],
+   "concordancia_global_pct": [92.6, 1],
+   "kappa": [0.849, 3],
+   "discordancia_quantidade_pct": [3.8, 1],
+   "discordancia_alocacao_pct": [3.6, 1],
+   "fragmentos_vegetacao": [71106, 0],
+   "pct_fragmentos_menores_0001km2": [81, 0]
+  },
+  "objeto": {
+   "area_vegetacao_km2": [1862.2, 1],
+   "Dk_pct": [6.7, 1],
+   "vegetacao_nos_dois_km2": [1680.9, 1],
+   "apenas_metodo_A_km2": [64.2, 1],
+   "apenas_metodo_B_km2": [181.3, 1],
+   "concordancia_global_pct": [92.2, 1],
+   "kappa": [0.841, 3],
+   "discordancia_quantidade_pct": [3.7, 1],
+   "discordancia_alocacao_pct": [4.1, 1],
+   "fragmentos_vegetacao": [5836, 0],
+   "veg_A_coincidente_com_B_pct": [96.3, 1],
+   "veg_B_coincidente_com_A_pct": [90.3, 1]
+  }
+ },
+ "discordancias_objeto": {
+  "apenas_B": {
+   "pct_area_em_fragmentos_maiores_10ha": [34.4, 1],
+   "pct_area_ate_30m_da_borda_A": [33.5, 1]
+  },
+  "apenas_A": {
+   "pct_area_ate_30m_da_borda_A": [63.2, 1],
+   "pct_area_em_fragmentos_menores_1ha": [45.8, 1]
+  },
+  "ambos": {
+   "ndvi_mediana": [0.86, 2]
+  }
+ },
+ "_outros_valores_do_artigo": {
+  "area_metodo_A_km2": 1745.1,
+  "limiar_otsu_ndvi": 0.614,
+  "ndvi_mediana_discordancias": "entre 0,63 e 0,65 (apenas A e apenas B)",
+  "tempo_calculo_pixel_s": 1.0,
+  "tempo_calculo_objeto_s": 52.9
+ }
+}
